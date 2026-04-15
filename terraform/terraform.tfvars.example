@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars (which is git-ignored) and fill in values.
+# terraform.tfvars is never committed — it may contain account-specific details.
+
+aws_region          = "us-east-1"
+bucket_name         = "559928725722-fed-module-demo"
+alternate_domain    = "fedmoduledemo.zamait.com"
+environment         = "production"
+
+acm_certificate_arn = "arn:aws:acm:us-east-1:559928725722:certificate/6d333761-e62c-4240-9d1a-dd75750e477d"
